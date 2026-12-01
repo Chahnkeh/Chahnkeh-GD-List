@@ -13,5 +13,10 @@
     "id": "12_demons_christmas_2026",
     "name": "12 Demons of Christmas 2026",
     "file": "wishlist_12_demons_christmas_2026.json"
-  }
+  },
+  {
+    "id": "wishlist_extreme_xxl",
+    "name": "Extreme Demon XXLs ≤ Very Hard NLW",
+    "file": "wishlist_extreme_xxl.json"
+}
 ]
