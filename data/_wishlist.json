@@ -18,5 +18,10 @@
     "id": "wishlist_extreme_xxl",
     "name": "Extreme Demon XXLs ≤ Very Hard NLW",
     "file": "wishlist_extreme_xxl.json"
-}
+  },
+  {
+    "id": "idl_promoted",
+    "name": "IDL Promoted",
+    "file": "wishlist_idl_promoted.json"
+  }
 ]
