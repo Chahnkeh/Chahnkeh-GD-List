@@ -1,0 +1,12 @@
+[
+  {
+    "id": "aredl_main",
+    "name": "AREDL Main List",
+    "file": "wishlist_aredl_main.json"
+  },
+  {
+    "id": "ids_insane",
+    "name": "Insane Demon Spreadsheet",
+    "file": "wishlist_ids.json"
+  }
+]

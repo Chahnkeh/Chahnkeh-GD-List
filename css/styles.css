@@ -59,6 +59,12 @@ body[data-page="aredl"] {
     --accent-rgb: 230 92 0;
 }
 
+body[data-page="wishlist"] {
+    --accent: #d4a017;
+    --accent-text: #f0c94d;
+    --accent-rgb: 212 160 23;
+}
+
 * {
     box-sizing: border-box;
     margin: 0;
@@ -870,4 +876,106 @@ nav {
     max-width: 65ch;
     line-height: 1.6;
     overflow-wrap: anywhere;
+}
+
+@media (min-width: 768px) {
+    body[data-page="wishlist"] {
+        height: 100vh;
+        height: 100dvh;
+        min-height: 30rem;
+        overflow: hidden;
+    }
+}
+
+/* Checklist */
+.wishlist-panel {
+    max-width: 40rem;
+    margin-inline: auto;
+}
+
+.wishlist-header {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-bottom: 1rem;
+    padding-bottom: 0.75rem;
+    border-bottom: 1px solid rgb(var(--accent-rgb) / 0.45);
+}
+
+.wishlist-header h2 {
+    font-size: 1.25rem;
+    font-weight: 700;
+}
+
+.wishlist-progress {
+    font-size: 0.9rem;
+    color: var(--text-dim);
+    font-variant-numeric: tabular-nums;
+}
+
+.wishlist-items {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+}
+
+.wishlist-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.75rem;
+    padding: 0.65rem 0.75rem;
+    background: var(--bg-raised);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    transition: background-color 0.15s, border-color 0.15s;
+}
+
+.wishlist-item:hover {
+    background: rgb(255 255 255 / 0.04);
+}
+
+.wishlist-item.is-done {
+    opacity: 0.55;
+    border-color: rgb(var(--accent-rgb) / 0.35);
+}
+
+.wishlist-item.is-done .wishlist-name {
+    text-decoration: line-through;
+    color: var(--text-dim);
+}
+
+.wishlist-check {
+    flex: none;
+    width: 1.15rem;
+    height: 1.15rem;
+    margin-top: 0.15rem;
+    accent-color: var(--accent);
+    cursor: pointer;
+}
+
+.wishlist-text {
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.1rem;
+}
+
+.wishlist-name {
+    font-weight: 700;
+    color: var(--text);
+    text-decoration: none;
+}
+
+.wishlist-name:hover {
+    color: var(--accent-text);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.wishlist-id {
+    font-family: var(--font-mono);
+    font-size: 0.8rem;
+    color: var(--text-dim);
 }
