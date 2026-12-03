@@ -23,5 +23,10 @@
     "id": "idl_promoted",
     "name": "IDL Promoted",
     "file": "wishlist_idl_promoted.json"
+  },
+  {
+    "id": "awful_august_2027_candidates",
+    "name": "Awful August 2027 Candidates",
+    "file": "wishlist_awful_august_2027_candidates.json"
   }
 ]
